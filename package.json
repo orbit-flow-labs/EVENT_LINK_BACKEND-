@@ -7,8 +7,8 @@
     "node": ">=22"
   },
   "scripts": {
-    "start": "tsx server.ts",
-    "dev": "tsx watch server.ts",
+    "start": "node init && tsx server.ts",
+    "dev": "node init && tsx watch server.ts",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "test": "NODE_ENV=test node --import tsx --test"
   },
@@ -19,6 +19,7 @@
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.9.1",
+    "node-fetch": "^3.3.2",
     "nodemailer": "^9.0.3"
   },
   "devDependencies": {
